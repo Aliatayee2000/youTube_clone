@@ -5,9 +5,8 @@
   top: 80px;
   left: 0px;
   bottom: 0px;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
+  z-index: 51;
+  padding-top: 5px;
 }
 
 .sidebar-icons {
@@ -18,6 +17,12 @@
   border: none;
   background-color: transparent;
   border-radius: 8px;
+  height: 86px;
+  width: 80px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
 }
 
 .sidebar-buttons:hover {
@@ -25,4 +30,5 @@
 }
 .button-name {
   margin-top: 5px;
+  font-size: 12px;
 }
