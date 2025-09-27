@@ -1,0 +1,28 @@
+#sidebar {
+  background-color: white;
+  position: fixed;
+  width: 80px;
+  top: 80px;
+  left: 0px;
+  bottom: 0px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.sidebar-icons {
+  width: 25px;
+}
+
+.sidebar-buttons {
+  border: none;
+  background-color: transparent;
+  border-radius: 8px;
+}
+
+.sidebar-buttons:hover {
+  background-color: rgb(208, 205, 205);
+}
+.button-name {
+  margin-top: 5px;
+}

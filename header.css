@@ -1,0 +1,130 @@
+#header {
+  display: flex;
+  flex-direction: row;
+  height: 80px;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  background-color: white;
+  top: 0px;
+  left: 0px;
+  right: 0px;
+  border-width: 0px;
+  border-bottom-width:1px ;
+  border-color: rgb(220, 215, 215);
+  border-style: solid;
+z-index: 50;
+}
+
+.leftsight {
+  display: flex;
+  flex-direction: row;
+  width: 180px;
+  justify-content: space-between;
+  height: 70px;
+}
+
+#menu {
+  width: 30px;
+  margin-left: 25px;
+  height: 30px;
+  margin-top: 18px;
+}
+
+#logo {
+  margin-bottom: 5px;
+  margin-left: 30px;
+  width: 100px;
+}
+
+.middsight {
+  flex: 1;
+  display: flex;
+  height: 70px;
+  margin-right: 35px;
+  margin-left: 80px;
+  align-items: center;
+}
+
+#sbox {
+  min-width: 70px;
+  height: 36px;
+  flex: 1;
+  border-radius: 2px;
+  border-style: solid;
+  border-width: 1px;
+  border-color: rgb(166, 164, 164);
+  box-shadow: inset 1px 2px 3px rgba(0, 0, 0, 0.1);
+}
+
+#sbox::placeholder {
+  font-family: Arial, Helvetica, sans-serif;
+  padding-left: 18px;
+  font-size: 18px;
+}
+
+#search-button {
+  width: 70px;
+  height: 39px;
+  background-color: rgb(245, 245, 245);
+  border-width: 1px;
+  border-radius: 2px;
+  border-style: solid;
+  margin-left: -1.5px;
+  border-color: rgb(166, 164, 164);
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+#search-icon {
+  width: 30px;
+  background-color: transparent;
+}
+
+#voice-search-button {
+  background-color: rgb(245, 245, 245);
+  width: 40px;
+  height: 40px;
+  margin-left: 12px;
+  border-radius: 20px;
+  border: none;
+  border-color: grey;
+  display: flex;
+  align-items: center;
+}
+
+#voice-search-icon {
+  width: 30px;
+}
+
+.right-sight-header {
+  display: flex;
+  width: 250px;
+  height: 70px;
+  justify-content: space-between;
+}
+
+#upload-icon {
+  width: 30px;
+}
+
+#apps-icon {
+  width: 30px;
+  margin-left: 30px;
+}
+
+#notifications-icon {
+  width: 30px;
+  margin-left: 24px;
+}
+
+#my-pic {
+  width: 50px;
+  height: 50px;
+  margin-left: 50px;
+  margin-top: 8px;
+  border-radius: 25px;
+  margin-right: 25px;
+  margin-left: 20px;
+}
