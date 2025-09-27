@@ -7,13 +7,21 @@ p {
   grid-template-columns: 1fr;
 }
 
-.video-continer{
+.video-continer {
   position: relative;
 }
 .thumbnail {
   width: 100%;
   border-radius: 2px;
   height: 100%;
+}
+.video-lenght {
+  background-color: black;
+  color: white;
+  position: absolute;
+  bottom: 5px;
+  right: 5px;
+  padding: 3px;
 }
 
 .ppic {
@@ -62,14 +70,4 @@ p {
 .unit-scale-grid {
   display: grid;
   grid-template-columns: 50px 1fr;
-}
-
-.video-lenght{
-  background-color: black;
-  color: white;
-  position: absolute;
-  bottom: 5px;
-  right: 5px;
-  padding: 3px;
- 
 }
